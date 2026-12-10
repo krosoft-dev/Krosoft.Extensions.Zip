@@ -10,6 +10,6 @@
 		<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
 	</ItemGroup>
 	<ItemGroup>
-		<PackageReference Include="Krosoft.Extensions.Core" Version="2026.11.27.14276" />
+		<PackageReference Include="Krosoft.Extensions.Core" Version="2026.12.9.14841" />
 	</ItemGroup>
 </Project>
